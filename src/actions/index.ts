@@ -54,7 +54,7 @@ export async function signUp(
     revalidatePath("/");
     return { success: true };
   } catch (error) {
-    console.error("Sign up error:", error);
+    console.error("Sign up error has happened:", error);
     return { success: false, error: "An error occurred during sign up" };
   }
 }
